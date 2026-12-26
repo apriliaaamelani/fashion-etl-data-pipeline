@@ -1,0 +1,21 @@
+# Kredensial Google Cloud / Service Account (WAJIB DIKECUALIKAN)
+*.json
+credentials.json
+.env
+
+# Laporan test coverage & cache pytest
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Cache Python & virtual environment
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+env/
+
+# Pengaturan editor & file catatan sementara
+.vscode/
+.idea/
+submission.txt
